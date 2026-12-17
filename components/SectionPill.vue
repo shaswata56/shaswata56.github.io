@@ -6,6 +6,7 @@
         :key="s.id"
         :href="'#' + s.id"
         :title="s.label"
+        :aria-label="s.label"
         class="pill-dot"
         :class="{ active: activeSection === s.id }"
       />

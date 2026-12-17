@@ -621,19 +621,54 @@ onMounted(() => {
   }
 });
 
+const pageTitle = "Shaswata Das — Backend & Security Engineer";
+const pageDescription =
+  "Backend and security engineer in Dhaka working in Go, C# and Python: identity (OAuth 2.0, SAML, MFA), distributed systems and AI tooling. Software Engineer at Orbitax.";
+
+// Tells crawlers and AI agents who this page is about, without making them infer it from the markup.
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: "https://shaswata.me/",
+  mainEntity: {
+    "@type": "Person",
+    "@id": "https://shaswata.me/#person",
+    name: "Shaswata Das",
+    url: "https://shaswata.me/",
+    image: "https://shaswata.me/og-image.jpg",
+    description: pageDescription,
+    jobTitle: "Software Engineer",
+    worksFor: { "@type": "Organization", name: "Orbitax", url: "https://orbitax.com/" },
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Shahjalal University of Science and Technology",
+    },
+    address: { "@type": "PostalAddress", addressLocality: "Dhaka", addressCountry: "BD" },
+    knowsAbout: [
+      "Backend engineering", "Distributed systems", "Application security", "Identity and access management",
+      "OAuth 2.0", "SAML", "Retrieval-augmented generation", "Go", "C#", "Python",
+    ],
+    sameAs: [
+      "https://github.com/shaswata56",
+      "https://linkedin.com/in/shaswata56",
+      "https://blog.shaswata.me",
+    ],
+    subjectOf: {
+      "@type": "DigitalDocument",
+      name: "Résumé of Shaswata Das",
+      url: "https://shaswata.me/Shaswata_Das-R%C3%A9sum%C3%A9.pdf",
+      encodingFormat: "application/pdf",
+    },
+  },
+};
+
 useHead({
-  title: "Shaswata Das",
   meta: [
     { name: "viewport", content: "width=device-width, initial-scale=1.0" },
     {
       "http-equiv": "Content-Security-Policy",
       content:
-        "default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloud.umami.is; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
-    },
-    {
-      name: "description",
-      content:
-        "Portfolio of Shaswata Das. Software Engineer, Developer, Hacker. Currently Software Engineer at Orbitax Bangladesh Limited, sister concern of Orbitax LLC. B.Eng from Shahjalal University of Science and Technology, Sylhet, Bangladesh.",
+        "default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloud.umami.is https://gateway.umami.is; object-src 'none'; base-uri 'self'",
     },
   ],
   htmlAttrs: {
@@ -651,6 +686,7 @@ useHead({
     { rel: "manifest", href: "/site.webmanifest" },
   ],
   script: [
+    { type: "application/ld+json", innerHTML: JSON.stringify(structuredData) },
     {
       src: "https://cloud.umami.is/script.js",
       defer: true,
@@ -659,17 +695,15 @@ useHead({
   ],
 });
 useSeoMeta({
-  title: "Shaswata Das",
-  ogTitle: "Shaswata Das",
-  description:
-    "Portfolio of Shaswata Das. Software Engineer, Developer, Hacker. Currently Software Engineer at Orbitax Bangladesh Limited, sister concern of Orbitax LLC. B.Eng from Shahjalal University of Science and Technology, Sylhet, Bangladesh.",
-  ogDescription:
-    "Portfolio of Shaswata Das. Software Engineer, Developer, Hacker. Currently Software Engineer at Orbitax Bangladesh Limited, sister concern of Orbitax LLC. B.Eng from Shahjalal University of Science and Technology, Sylhet, Bangladesh.",
+  title: pageTitle,
+  ogTitle: pageTitle,
+  description: pageDescription,
+  ogDescription: pageDescription,
   ogImage: "https://shaswata.me/og-image.jpg",
   ogUrl: "https://shaswata.me",
   twitterCard: "summary_large_image",
-  twitterTitle: "Shaswata Das",
-  twitterDescription: "Portfolio of Shaswata Das",
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
   twitterImage:
     "https://shaswata.me/og-image.jpg",
 });

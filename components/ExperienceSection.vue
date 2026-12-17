@@ -36,14 +36,14 @@ export default {
           company: "Orbitax",
           timeframe: "Mar 2024 – Present",
           description:
-            "Database modernization, microservices, security hardening, cost optimization. Worked across the stack — migrated SQL Server to MongoDB, built a Python CQRS service bridging SignalR with RabbitMQ, tightened up CSP and RBAC on the identity platform, and helped ship XatBot, an LLM-powered tax assistant over a 70k-document corpus. Also integrated XatBot into Claude Connectors via OAuth.",
+            "Sole engineer on a ground-up rewrite of the production Identity Provider from ASP.NET to Go, with full feature parity (OAuth 2.0, OIDC, SAML, SCIM, MFA): a single 44 MB static binary that autoscales on Kubernetes, completed in about 8 weeks against a 15–16 week estimate. Architected the backend of XatBot, an AI tax assistant over 70k+ legal documents, and integrated it into Claude Connectors via OAuth. Also migrated SQL Server to MongoDB, built a Python CQRS service bridging SignalR with RabbitMQ, and tightened CSP and RBAC on the identity platform.",
         },
         {
           role: "Associate Software Engineer",
           company: "Orbitax",
           timeframe: "Mar 2022 – Feb 2024",
           description:
-            "Remediated critical SAML SSO misconfigurations flagged by a Big 4 audit firm and assumed full ownership of the legacy Identity Provider. Stabilized passwordless MagicLink login, implemented RFC 6238 TOTP multi-factor authentication, and decoupled the admin application onto an isolated domain to reduce public attack surface. Delivered Net Operating Loss calculation module .",
+            "Remediated critical SAML SSO misconfigurations flagged by a Big 4 audit firm and assumed full ownership of the legacy Identity Provider. Stabilized passwordless MagicLink login, implemented RFC 6238 TOTP multi-factor authentication, and decoupled the admin application onto an isolated domain to reduce public attack surface. Delivered the Net Operating Loss calculation module.",
         },
         {
           role: "Software Engineer Intern",

@@ -33,8 +33,8 @@ export default {
       educations: [
         {
           institution: "Shahjalal University of Science and Technology",
-          degree: "Bachelor of Engineering, Software Engineering",
-          timeframe: "Feb 2018 - Jun 2023",
+          degree: "Bachelor of Science, Software Engineering",
+          timeframe: "Feb 2018 - Feb 2023",
           activities: null,
         },
         {

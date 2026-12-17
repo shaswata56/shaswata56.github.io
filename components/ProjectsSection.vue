@@ -90,6 +90,14 @@ export default {
       _toastTimer: null,
       projects: [
         {
+          title: "XatBot",
+          year: "Production",
+          description: "Orbitax's AI tax assistant, answering questions over a corpus of 70k+ legal documents. I architected its backend: retrieval-augmented generation, usage reporting, and the OAuth integration that brings it into Claude Connectors.",
+          tags: ["C#", "Python", "RAG", "Qdrant", "Azure"],
+          liveLink: "https://orbitax.com/solutions/ai-tax-assistant",
+          image: "",
+        },
+        {
           title: "GenericAI",
           year: "2024",
           description: "Agentic AI assistant built on the ReAct framework. Integrates LangChain, Gradio, and MongoDB — capable of web browsing, PDF analysis, image interpretation, and persistent memory across sessions.",
@@ -101,7 +109,7 @@ export default {
           title: "Facial Expression Recognition",
           year: "2022",
           description: "CNN-based vision system for real-time facial expression and mood classification. Built during university — trained and competed in Vision AI contests and Kaggle challenges.",
-          tags: ["Python", "PyTorch", "CNN", "OpenCV"],
+          tags: ["Python", "Keras", "CNN", "OpenCV"],
           codeLink: "https://github.com/shaswata56/Facial_Expression_Recognition",
           image: "/projects/facial-expression.webp",
         },
@@ -116,8 +124,8 @@ export default {
         {
           title: "klogger",
           year: "2020",
-          description: "Linux kernel module keylogger that captures all keystrokes system-wide, fully undetectable — no syslog traces, no process visibility.",
-          tags: ["C", "Linux", "LKM", "Rootkit"],
+          description: "Proof-of-concept Linux kernel module exploring how input looks from below user space: it attaches to the keyboard interrupt, reads raw scancodes, and decodes them in a tasklet. A small demonstration of why loading a kernel module means trusting it completely.",
+          tags: ["C", "Linux", "Kernel", "Security"],
           codeLink: "https://github.com/shaswata56/klogger",
           image: "",
         },
