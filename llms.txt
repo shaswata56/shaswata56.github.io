@@ -1,0 +1,40 @@
+# Shaswata Das
+
+> Backend and security engineer based in Dhaka, Bangladesh. Software Engineer at Orbitax, working mostly in Go, C# and Python on identity systems, distributed services and AI tooling.
+
+## Experience
+
+- Software Engineer, Orbitax (Mar 2024 – present): sole engineer on a ground-up rewrite of the production Identity Provider from ASP.NET to Go (OAuth 2.0, OIDC, SAML, SCIM, MFA), shipped as a single 44 MB static binary that autoscales on Kubernetes, in about 8 weeks against a 15–16 week estimate. Architected the backend of XatBot, an AI tax assistant over 70k+ legal documents, and integrated it into Claude Connectors via OAuth. Migrated SQL Server to MongoDB and built a Python CQRS service bridging SignalR with RabbitMQ.
+- Associate Software Engineer, Orbitax (Mar 2022 – Feb 2024): fixed critical SAML SSO misconfigurations flagged by a Big 4 audit, took full ownership of the legacy Identity Provider, and implemented RFC 6238 TOTP multi-factor authentication.
+- Software Engineer Intern, Orbitax (Sep 2021 – Feb 2022): ported a high-throughput .NET microservice to Go, cutting latency by 60% and memory use by 70%.
+
+## Education
+
+- B.Sc. in Software Engineering (2023), Shahjalal University of Science and Technology, Sylhet, Bangladesh
+
+## Projects
+
+- [XatBot](https://orbitax.com/solutions/ai-tax-assistant): Orbitax's production AI tax assistant (C#, Python, RAG, Qdrant, Azure)
+- [GenericAI](https://github.com/shaswata56/GenericAI): ReAct-based AI assistant (Python, LangChain, 2024)
+- [microOS](https://github.com/shaswata56/microOS): minimal operating system with its own bootloader and interrupt handling (C, Assembly, 2020)
+
+## Security research and open source
+
+- Coordinated vulnerability disclosure to open-source maintainers, with advisory reports in triage
+- [CVE-2026-85393 / GHSA-2g46-22mc-6gwp](https://github.com/advisories/GHSA-2g46-22mc-6gwp): credited as a remediation developer on a high-severity RSA PKCS#1 v1.5 signature forgery in node-forge (published December 2026, fixed in 1.4.1)
+- [simple-git 4.1.0](https://github.com/steveukx/git-js/releases/tag/simple-git%404.1.0): among the reporters thanked in the release notes for vulnerability reports that contributed to its security hardening (November 2026)
+- [Leon](https://github.com/leon-ai/leon/pull/594): fixed a path traversal in model downloads (merged 2026)
+- [Cirq, Google Quantum AI](https://github.com/quantumlib/Cirq/pull/3312): documentation contribution (merged 2020)
+
+## Links
+
+- [Website](https://shaswata.me/): full portfolio
+- [Résumé (PDF)](https://shaswata.me/Shaswata_Das-R%C3%A9sum%C3%A9.pdf)
+- [GitHub](https://github.com/shaswata56)
+- [LinkedIn](https://linkedin.com/in/shaswata56)
+- [Blog](https://blog.shaswata.me)
+
+## Optional
+
+- [Arcade](https://shaswata.me/arcade.html): browser games and simulations, including a real-time Schrödinger equation lab
+- [The Permanent Garden](https://shaswata.me/garden): every visitor plants one permanent mark, placed by quantum randomness
