@@ -31,6 +31,10 @@ export default {
         { name: "Cycling", icon: "fa-solid fa-person-biking" },
         { name: "Kayaking",icon: "fa-solid fa-water" },
         { name: "Boating", icon: "fa-solid fa-sailboat" },
+        { name: "DJing",   icon: "fa-solid fa-compact-disc" },
+        { name: "Sampling",icon: "fa-solid fa-wave-square" },
+        { name: "Esoterica",   icon: "fa-solid fa-eye" },
+        { name: "Cybernetics", icon: "fa-solid fa-arrows-spin" },
       ],
     };
   },
